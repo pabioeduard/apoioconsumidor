@@ -1,0 +1,41 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+:root {
+	--teal-400: #2B8AB9;
+	--teal-600: #1E6A94;
+	--teal-700: #155170;
+	--muted: #4a5568;
+	--bg: #f9fafb;
+	--card: #fff;
+}
+
+body {
+	font-family: Inter, Segoe UI, system-ui, -apple-system, "Helvetica Neue",
+		Arial;
+}
+
+.btn {
+	display: inline-block;
+	padding: .7rem 1.2rem;
+	border-radius: 8px;
+	background-color: rgb(230, 247, 255);
+	color: rgb(30, 106, 148);
+	font-weight: 700;
+	text-decoration: none;
+	margin: .25rem;
+	min-width: 150px;
+}
+
+.btn.secondary {
+	background-color: rgb(19, 75, 103);
+	color: #fff;
+}
+
+.required {
+	color: red;
+	margin-left:.25rem;
+}
